@@ -1,0 +1,23 @@
+.ai-panel { margin-top: 16px; }
+.ai-form { display: grid; gap: 14px; padding: 18px; margin: 0; overflow-wrap: anywhere; }
+.ai-form label { display: grid; gap: 6px; font-weight: 600; }
+.ai-form :is(input,textarea,select) { width: 100%; font: inherit; font-weight: 400; color: var(--text); background: var(--subtle); border: 1px solid var(--strong-border); border-radius: 6px; padding: 9px 10px; }
+.ai-form textarea, .ai-form pre { font-family: Consolas, monospace; resize: vertical; }
+.ai-form :is(input,textarea,select):focus-visible { outline: 2px solid var(--accent); }
+.ai-form p,.ai-form ul { margin: 0; }
+.ai-form ul { padding-left: 22px; }
+.ai-actions,.run-meta,.ai-success,.ai-list { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.ai-actions .primary,.ai-form .secondary { border-radius: 6px; padding: 8px 14px; }
+.ai-actions .primary { color: var(--surface); background: var(--accent); }
+.ai-form .secondary { color: var(--accent); background: var(--selected); }
+.ai-actions button:disabled { opacity: .55; cursor: default; }
+.ai-failure { color: var(--danger); }
+.ai-success, .run-meta span, .run-meta code { font-size: 12px; color: var(--secondary); }
+.ai-list { padding: 16px; max-height: 220px; overflow: auto; }
+.ai-list code { background: var(--subtle); padding: 5px 8px; border-radius: 4px; overflow-wrap: anywhere; }
+.run-list { list-style: none; padding: 8px; margin: 0; max-height: 220px; overflow: auto; }
+.run-list button { display: flex; width: 100%; justify-content: space-between; text-align: left; padding: 8px; border-radius: 4px; }
+.run-list button[aria-pressed=true] { background: var(--selected); }
+.ai-form details { color: var(--secondary); } .ai-form summary { cursor: pointer; }
+.ai-form pre { white-space: pre-wrap; }
+
